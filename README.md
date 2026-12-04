@@ -70,7 +70,7 @@ i would love to focus on react, python and node.js in the future.
 
 ### Useful resources
 
-- [Example resource 1](https://www.w3schools.com/) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
+- [Example resource 1](https://www.w3schools.com/) - This resource helped me in creating functions in javascript and debugging errors in javascript as well.
 
 ### AI Collaboration
 
