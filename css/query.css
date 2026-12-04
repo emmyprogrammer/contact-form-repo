@@ -1,0 +1,46 @@
+@media(min-width: 62.5em) {
+.container {
+    max-width: 28.125em;
+    top: 50%;
+    left: 50%;
+}
+
+input, textarea {
+    font-family: inherit;
+}
+
+.name {
+    display: flex;
+    gap: 2.8em;
+}
+
+.first-name input, .last-name input{
+    width: 115%;
+}
+
+.email input {
+    width: 97%;
+}
+
+.general-support {
+    display: flex;
+    gap: 1em;
+}
+
+.general-div, .support-div{
+    width: 100%;
+}
+
+textarea {
+    width: 100%;
+        text-indent: 15px;
+}
+    .icon-success {
+        margin-right: 10px;
+        margin-top: 5px;
+    }
+
+.hidden {
+    display: none;
+}
+}

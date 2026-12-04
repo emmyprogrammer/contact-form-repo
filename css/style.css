@@ -1,0 +1,138 @@
+.attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    body {
+        background-color:  hsl(148, 38%, 91%);
+        font-family: "Karla", sans-serif;
+    }
+
+    input, textarea {
+        font-family: inherit;
+    }
+
+    .success-message {
+        background-color: hsl(187, 24%, 22%);
+        color: hsl(0, 0%, 100%);
+        width: 50%;
+        max-width: 300px;
+        border-radius: 10px;
+        padding: 15px;
+        margin-left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .error-box {
+        border: 1.5px solid hsl(0, 66%, 54%);
+    }
+
+    .error-message {
+        color: hsl(0, 66%, 54%);
+        font-size: 11px;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .main-message {
+        font-size: 11px;
+        margin-top: 10px;
+    }
+
+    .container {
+        margin: 0 auto;
+        background-color: #fff;
+        width: 50%;
+        max-width: 200px;
+        top: 50%;
+        left: 50%;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .contact {
+        margin: 10px 10px 10px 10px;
+        font-size: 18px;
+    }
+    
+    .form {
+        margin: 10px;
+    }
+
+    .email, .query, .consent{
+        margin-top: 12px;
+    }
+
+     label {
+        font-size: 13px;
+        margin-top: 15px;
+        margin-bottom: 30px;
+    }
+
+
+     input {
+        margin-top: 7px;
+        margin-bottom: .7em;
+        text-indent: 15px;
+        /* height: 25px; */
+        border-radius: 5px;
+        border: 1px solid  hsl(186, 15%, 59%);
+    }
+
+    .first-name input, .last-name input, .email input {
+        height: 25px;
+    }
+
+    .query label {
+        font-size: 13px;
+    }
+
+    .general-div {
+        border: 1px solid hsl(186, 15%, 59%);
+        border-radius: 5px;
+        margin-bottom: 5px;
+        margin-top: 10px;
+    }
+
+    .support-div {
+          border: 1px solid hsl(186, 15%, 59%);
+        border-radius: 5px;
+        margin-top: 9px;
+    }
+
+    .general, .support  {
+        font-size: 13px;
+    };
+
+    textarea {
+        text-indent: 15px;
+    }
+
+    .consent {
+        font-size: 12px;
+    }
+
+    .message {
+        margin-top: 13px;
+    }
+
+    .icon-success {
+        margin-right: 10px;
+    }
+    
+    .consent {
+        margin-top: 5px;
+        font-size: 13px;
+    }
+
+    .submit-btn {
+        margin-top: 14px;
+        margin-bottom: 7px;
+        padding: 10px;
+        width: 100%;
+        background-color:  hsl(169, 82%, 27%);
+        border: none;
+        border-radius: 10px;
+        color: hsl(0, 0%, 100%);
+        font-size: 13px;
+    }
