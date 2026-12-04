@@ -25,11 +25,11 @@ input, textarea {
 
 .name {
     display: flex;
-    gap: 2.8em;
+    gap: 3.8em;
 }
 
 .first-name input, .last-name input{
-    width: 115%;
+    width: 125%;
 }
 
 .email input {
