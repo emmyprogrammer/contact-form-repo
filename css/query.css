@@ -1,3 +1,17 @@
+@media(min-width: 18.75em) {
+ .first-name input, .last-name input, .email input, textarea {
+    width: 100%;
+ }
+
+ .query label {
+    font-size: 13px;
+ }
+
+ .general, .support {
+    font-size: 12px;
+ }
+}
+
 @media(min-width: 62.5em) {
 .container {
     max-width: 28.125em;

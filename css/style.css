@@ -73,8 +73,7 @@
      input {
         margin-top: 7px;
         margin-bottom: .7em;
-        text-indent: 15px;
-        /* height: 25px; */
+        text-indent: 0.9375em;
         border-radius: 5px;
         border: 1px solid  hsl(186, 15%, 59%);
     }
