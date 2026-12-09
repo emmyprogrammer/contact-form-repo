@@ -9,14 +9,14 @@ const emailInput = document.getElementById('email');
 console.log(firstNameInput, lastNameInput, emailInput);
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 console.log(emailRegex);
-const general = document.querySelector('#general')
-const support = document.querySelector('#support')
+const general = document.getElementById('general')
+const support = document.getElementById('support')
 console.log(general, support);
 const queryInputs = document.querySelector('input[name="query"]:checked');
 console.log(queryInputs);
 const messageTextArea = document.querySelector('#textarea');
 console.log(messageTextArea);
-const consentBox = document.querySelector('#consent-rad');
+const consentBox = document.getElementById('consent-rad');
 console.log(consentBox);
 const btnSubmit = document.querySelector('.submit-btn');
 console.log(btnSubmit);
@@ -69,7 +69,7 @@ btnSubmit.addEventListener("click", function(event) {
     errorMessage[5].classList.remove('hidden')
     console.log('Please click the radio button')
   } else {
-    errorMessage[5].classList.add('hidden')
+    errorMessage[5].classList.add('hidden');
   }
 }
 
