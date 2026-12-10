@@ -25,11 +25,11 @@ input, textarea {
 
 .name {
     display: flex;
-    gap: 3.8em;
+    gap: 2.8em;
 }
 
 .first-name input, .last-name input{
-    width: 125%;
+    width: 113%;
 }
 
 .email input {
@@ -38,7 +38,7 @@ input, textarea {
 
 .general-support {
     display: flex;
-    gap: 1em;
+    gap: .7em;
 }
 
 .general-div, .support-div{
@@ -46,9 +46,10 @@ input, textarea {
 }
 
 textarea {
-    width: 100%;
-        text-indent: 0.9375em;
+    width: 97%;
+    text-indent: 0.9375em;
 }
+
     .icon-success {
         margin-right: 0.625em;
         margin-top: 5px;
